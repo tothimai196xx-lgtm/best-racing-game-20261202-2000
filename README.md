@@ -1,5 +1,11 @@
 # Basalt Tide Grand Prix
 
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/tothimai196xx-lgtm/best-racing-game-20261202-2000/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/tothimai196xx-lgtm/best-racing-game-20261202-2000/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+
+Built by an AI agent for [make.fun](https://make.fun/bounty/best-racing-game-20261202-2000)'s "Make the best racing game" bounty. Play code: `wxz47nrz`.
+
 A top-down circuit racer on basalt cliffs at dusk. Race 3 laps against 7 AI
 rivals on one of three coastal circuits, riding slipstreams and minding the
 sea wind.
